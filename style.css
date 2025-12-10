@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+}
+
+.nav-1 {
+    background-color: yellow;
+    height: 100px;
+    color: yellow;
+}
+
+.section-1 {
+    background-color: blue;
+        height: 100px;
+        color: blue;
+}
+
+.div-1 {
+    background-color: red;
+        height: 100px;
+        color: red;
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+}
+
+#name{
+    color: blue;
+}
